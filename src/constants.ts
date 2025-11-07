@@ -5,6 +5,7 @@ import Ecommerce from "@/assets/ecommerce.png";
 import Blog from "@/assets/blog.png";
 import Movie from "@/assets/movie.png";
 import Hotel from "@/assets/hotel_landing_page.png";
+import Melodies from "@/assets/melodies.png";
 
 import HTML from "./assets/html.png";
 import CSS from "./assets/css.png";
@@ -183,6 +184,16 @@ export const projects = [
     github:
       "https://github.com/Kranti803/internship_task_hotelBooking_landingPage",
     demo: "https://hotel-booking-landing.vercel.app/",
+  },
+  {
+    title: "Melodies",
+    description:
+      "A modern music streaming web app built with React, TypeScript, and Redux Toolkit. Features include google authentication, playlists, favorites, a music player and admin dashboard.",
+    tech: ["React", "Redux Toolkit", "Node.js", "Tailwind CSS", "Express.js", "MongoDB"],
+    image: Melodies,
+    github:
+      "https://github.com/Kranti803/Melodies_frontend",
+    demo: "https://melodies-frontend.vercel.app/",
   },
 ];
 
