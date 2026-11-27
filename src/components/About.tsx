@@ -38,7 +38,7 @@ const About = () => {
           </p>
 
           <Link
-            href={"/KRANTI'S RESUME (4).pdf"}
+            href={"/resume_kranti.pdf"}
             download={true}
             className="inline-flex items-center gap-2 px-6 py-2 rounded-md dark:bg-stone-600/30 dark:border-stone-700 border text-slate-100 bg-[#141414] font-medium"
           >
